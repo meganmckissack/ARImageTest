@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 100,
+    "left": 0,
+    "width": 1499,
+    "height": 1999,
+    "isRotated": true,
+    "originalWidth": 1499,
+    "originalHeight": 2202
+  },
+  "imagePath": "image-targets/patternTest_luminance.png",
+  "metadata": null,
+  "name": "patternTest",
+  "resources": {
+    "originalImage": "patternTest_original.png",
+    "croppedImage": "patternTest_cropped.png",
+    "thumbnailImage": "patternTest_thumbnail.png",
+    "luminanceImage": "patternTest_luminance.png"
+  },
+  "created": 1796770676429,
+  "updated": 1796770826343
+}
